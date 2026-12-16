@@ -1,0 +1,10 @@
+{
+  "description": "Shop premium mattresses, beds, pillows, and sleep accessories, with personalized recommendations, easy checkout, and order tracking for better rest.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
